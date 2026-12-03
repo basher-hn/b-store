@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-<title>متجر بشير</title>
+<title>متجر بشير VIP</title>
 <style>
   * {
     box-sizing: border-box;
@@ -14,35 +14,80 @@
   body {
     margin: 0;
     padding: 0;
-    background: linear-gradient(145deg, #eef2f6 0%, #dfe6ed 50%, #cfd8e3 100%);
+    background: linear-gradient(150deg, #f4f7fa 0%, #e4ebf2 50%, #d3dde8 100%);
     background-attachment: fixed;
     color: #1e293b;
     text-align: right;
-    padding-bottom: 78px;
+    padding-bottom: 82px;
   }
   .glass-box {
-    background: rgba(255, 255, 255, 0.72);
-    backdrop-filter: blur(14px);
-    -webkit-backdrop-filter: blur(14px);
-    border: 1px solid rgba(255, 255, 255, 0.95);
+    background: rgba(255, 255, 255, 0.78);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid #ffffff;
     border-bottom: 2px solid #cbd5e1;
     border-radius: 6px;
     padding: 8px;
     margin: 6px;
-    box-shadow: 0 6px 16px rgba(100, 116, 139, 0.16), inset 0 2px 3px rgba(255, 255, 255, 1);
+    box-shadow: 0 8px 20px rgba(71, 85, 105, 0.14), inset 0 2px 3px rgba(255, 255, 255, 1);
   }
-  .header {
-    text-align: center;
-    font-size: 20px;
+  .vip-header {
+    background: linear-gradient(180deg, #ffffff 0%, #eef2f6 100%);
+    position: relative;
+    overflow: hidden;
+  }
+  .vip-badge {
+    float: left;
+    background: linear-gradient(135deg, #334155 0%, #0f172a 50%, #475569 100%);
+    color: #f8fafc;
+    border: 1px solid #94a3b8;
+    border-radius: 6px;
+    padding: 4px 10px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    box-shadow: 0 3px 8px rgba(15, 23, 42, 0.25), inset 0 1px 1px rgba(255,255,255,0.4);
+  }
+  .store-title {
+    font-size: 19px;
     font-weight: bold;
     color: #0f172a;
-    letter-spacing: 0.5px;
     text-shadow: 0 1px 0 #ffffff;
-    background: linear-gradient(180deg, rgba(255,255,255,0.9), rgba(241,245,249,0.75));
+  }
+  .store-sub {
+    font-size: 11px;
+    color: #64748b;
+    margin-top: 2px;
+  }
+  .vip-banner {
+    background: linear-gradient(135deg, #334155 0%, #1e293b 60%, #0f172a 100%);
+    color: #ffffff;
+    border: 1px solid #94a3b8;
+    border-bottom: 3px solid #020617;
+    box-shadow: 0 10px 22px rgba(15, 23, 42, 0.25), inset 0 1px 2px rgba(255,255,255,0.35);
+    position: relative;
+  }
+  .banner-tag {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 6px;
+    padding: 2px 8px;
+    font-size: 11px;
+    margin-bottom: 4px;
+  }
+  .banner-title {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 3px;
+  }
+  .banner-desc {
+    font-size: 12px;
+    color: #cbd5e1;
   }
   .search-input, .modal-input {
     width: 100%;
-    background: rgba(248, 250, 252, 0.9);
+    background: rgba(248, 250, 252, 0.95);
     border: 1px solid #cbd5e1;
     border-top: 1px solid #94a3b8;
     border-radius: 6px;
@@ -51,12 +96,9 @@
     text-align: right;
     font-size: 14px;
     outline: none;
-    box-shadow: inset 0 2px 4px rgba(148, 163, 184, 0.2);
+    box-shadow: inset 0 2px 4px rgba(148, 163, 184, 0.22);
     -webkit-user-select: text;
     user-select: text;
-  }
-  .search-input::placeholder, .modal-input::placeholder {
-    color: #64748b;
   }
   .modal-input {
     margin: 6px 0;
@@ -70,7 +112,7 @@
   .cat-item {
     display: inline-block;
     background: linear-gradient(180deg, #ffffff 0%, #f1f5f9 100%);
-    color: #475569;
+    color: #334155;
     border: 1px solid #ffffff;
     border-bottom: 2px solid #cbd5e1;
     border-radius: 6px;
@@ -78,15 +120,15 @@
     margin: 6px 4px;
     font-size: 13px;
     font-weight: bold;
-    box-shadow: 0 3px 8px rgba(100, 116, 139, 0.14);
+    box-shadow: 0 4px 10px rgba(100, 116, 139, 0.14);
     cursor: pointer;
   }
   .cat-item.active {
-    background: linear-gradient(180deg, #475569 0%, #1e293b 100%);
+    background: linear-gradient(180deg, #475569 0%, #0f172a 100%);
     color: #ffffff;
     border: 1px solid #64748b;
-    border-bottom: 2px solid #0f172a;
-    box-shadow: 0 4px 10px rgba(30, 41, 59, 0.3), inset 0 1px 1px rgba(255,255,255,0.3);
+    border-bottom: 2px solid #020617;
+    box-shadow: 0 5px 12px rgba(15, 23, 42, 0.3), inset 0 1px 1px rgba(255,255,255,0.35);
   }
   .products-grid {
     text-align: center;
@@ -98,54 +140,78 @@
     vertical-align: top;
     font-size: 14px;
     text-align: right;
+    position: relative;
+  }
+  .ribbon {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background: linear-gradient(180deg, #334155, #0f172a);
+    color: #ffffff;
+    font-size: 10px;
+    font-weight: bold;
+    padding: 2px 6px;
+    border-radius: 6px;
+    border: 1px solid #94a3b8;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
   }
   .product-img {
     width: 100%;
     height: 115px;
-    background: linear-gradient(145deg, #f8fafc, #e2e8f0);
+    background: linear-gradient(145deg, #ffffff, #e2e8f0);
     border: 1px solid #ffffff;
     border-radius: 6px;
     margin-bottom: 6px;
     text-align: center;
     line-height: 115px;
-    font-size: 42px;
-    box-shadow: inset 0 2px 6px rgba(148, 163, 184, 0.28), 0 2px 4px rgba(255,255,255,0.8);
+    font-size: 44px;
+    box-shadow: inset 0 2px 6px rgba(148, 163, 184, 0.25), 0 2px 5px rgba(255,255,255,0.9);
+    cursor: pointer;
+  }
+  .stars {
+    font-size: 11px;
+    color: #64748b;
+    margin-bottom: 3px;
   }
   .product-title {
     font-weight: bold;
-    color: #1e293b;
-    font-size: 14px;
+    color: #0f172a;
+    font-size: 13px;
     margin-bottom: 6px;
-    height: 36px;
+    height: 34px;
     overflow: hidden;
+    cursor: pointer;
+  }
+  .price-box {
+    display: inline-block;
+  }
+  .old-price {
+    font-size: 10px;
+    color: #94a3b8;
+    text-decoration: line-through;
+    display: block;
   }
   .product-price {
-    color: #475569;
-    background: #f1f5f9;
-    border: 1px solid #e2e8f0;
-    border-radius: 6px;
-    padding: 3px 6px;
+    color: #0f172a;
     font-weight: bold;
     font-size: 13px;
-    display: inline-block;
-    margin-top: 2px;
   }
   .add-btn {
     float: left;
-    background: linear-gradient(180deg, #64748b 0%, #334155 100%);
+    background: linear-gradient(180deg, #475569 0%, #1e293b 100%);
     color: #ffffff;
     border: 1px solid #94a3b8;
     border-bottom: 2px solid #0f172a;
     border-radius: 6px;
-    padding: 5px 12px;
+    padding: 6px 12px;
+    margin-top: 2px;
     font-weight: bold;
     font-size: 15px;
-    box-shadow: 0 3px 8px rgba(51, 65, 85, 0.25), inset 0 1px 1px rgba(255,255,255,0.4);
+    box-shadow: 0 4px 10px rgba(30, 41, 59, 0.25), inset 0 1px 1px rgba(255,255,255,0.4);
     cursor: pointer;
   }
   .add-btn:active {
     transform: translateY(2px);
-    box-shadow: 0 1px 3px rgba(51, 65, 85, 0.3);
   }
   .clear {
     clear: both;
@@ -155,11 +221,11 @@
     bottom: 0;
     left: 0;
     right: 0;
-    background: rgba(248, 250, 252, 0.88);
-    backdrop-filter: blur(15px);
-    -webkit-backdrop-filter: blur(15px);
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
     border-top: 1px solid #ffffff;
-    box-shadow: 0 -4px 15px rgba(100, 116, 139, 0.15);
+    box-shadow: 0 -6px 18px rgba(71, 85, 105, 0.16);
     padding: 8px;
     text-align: center;
     z-index: 99;
@@ -174,28 +240,28 @@
     border-bottom: 2px solid #020617;
     border-radius: 6px;
     padding: 9px;
-    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.28), inset 0 1px 1px rgba(255,255,255,0.3);
+    box-shadow: 0 5px 14px rgba(15, 23, 42, 0.3), inset 0 1px 1px rgba(255,255,255,0.35);
     cursor: pointer;
   }
   .order-btn:active {
     transform: translateY(2px);
   }
-  .cart-modal {
+  .modal-bg {
     display: none;
     position: fixed;
     top: 0;
     left: 0;
     right: 0;
     bottom: 0;
-    background: rgba(226, 232, 240, 0.85);
-    backdrop-filter: blur(10px);
-    -webkit-backdrop-filter: blur(10px);
+    background: rgba(226, 232, 240, 0.88);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
     z-index: 999;
     overflow-y: auto;
-    padding-top: 20px;
+    padding-top: 18px;
   }
   .cart-item-row {
-    background: rgba(255, 255, 255, 0.85);
+    background: rgba(255, 255, 255, 0.9);
     border: 1px solid #cbd5e1;
     border-radius: 6px;
     padding: 8px;
@@ -228,62 +294,114 @@
 </head>
 <body>
 
-  <div class="glass-box header">متجر بشير</div>
-
-  <div class="glass-box">
-    <input type="text" class="search-input" id="searchBox" placeholder="ابحث عن منتج..." onkeyup="filterProducts()">
+  <!-- الهيدر الملكي VIP -->
+  <div class="glass-box vip-header">
+    <span class="vip-badge">VIP STORE</span>
+    <div class="store-title">متجر بشير</div>
+    <div class="store-sub">تشكيلة حصرية • توصيل سريع لجميع المحافظات</div>
+    <div class="clear"></div>
   </div>
 
+  <!-- بنر العروض الفاخر -->
+  <div class="glass-box vip-banner">
+    <div class="banner-tag">✦ عرض VIP خاص</div>
+    <div class="banner-title">خصومات حصرية على التشكيلة الجديدة</div>
+    <div class="banner-desc">اطلب الآن مباشرة عبر الواتساب مع خدمة الدفع عند الاستلام</div>
+  </div>
+
+  <!-- مربع البحث -->
+  <div class="glass-box">
+    <input type="text" class="search-input" id="searchBox" placeholder="ابحث في متجر VIP..." onkeyup="filterProducts()">
+  </div>
+
+  <!-- الأقسام -->
   <div class="cats">
     <div class="cat-item active" onclick="filterCat('all', this)">الكل</div>
     <div class="cat-item" onclick="filterCat('tech', this)">إلكترونيات</div>
-    <div class="cat-item" onclick="filterCat('watch', this)">ساعات</div>
+    <div class="cat-item" onclick="filterCat('watch', this)">ساعات فاخرة</div>
     <div class="cat-item" onclick="filterCat('acc', this)">إكسسوارات</div>
   </div>
 
+  <!-- شبكة المنتجات -->
   <div class="products-grid" id="productsList">
-    <div class="glass-box product-card" data-cat="tech" data-name="سماعة رأس لاسلكية" data-price="45000">
-      <div class="product-img">🎧</div>
-      <div class="product-title">سماعة رأس لاسلكية</div>
-      <div class="product-price">45,000 د.ع</div>
-      <button class="add-btn" onclick="addToCart('سماعة رأس لاسلكية', 45000)">+</button>
+    <div class="glass-box product-card" data-cat="tech" data-name="سماعة رأس لاسلكية برو" data-price="45000">
+      <div class="ribbon">الأكثر مبيعاً</div>
+      <div class="product-img" onclick="showDetails('سماعة رأس لاسلكية برو', 45000, 'صوت نقي عالي الدقة مع عزل ضوضاء وبطارية تدوم 30 ساعة.', '🎧')">🎧</div>
+      <div class="stars">★★★★★ (4.9)</div>
+      <div class="product-title" onclick="showDetails('سماعة رأس لاسلكية برو', 45000, 'صوت نقي عالي الدقة مع عزل ضوضاء وبطارية تدوم 30 ساعة.', '🎧')">سماعة رأس لاسلكية برو</div>
+      <div class="price-box">
+        <span class="old-price">55,000 د.ع</span>
+        <span class="product-price">45,000 د.ع</span>
+      </div>
+      <button class="add-btn" onclick="addToCart('سماعة رأس لاسلكية برو', 45000)">+</button>
       <div class="clear"></div>
     </div>
 
-    <div class="glass-box product-card" data-cat="watch" data-name="ساعة ذكية رياضية" data-price="60000">
-      <div class="product-img">⌚</div>
-      <div class="product-title">ساعة ذكية رياضية</div>
-      <div class="product-price">60,000 د.ع</div>
-      <button class="add-btn" onclick="addToCart('ساعة ذكية رياضية', 60000)">+</button>
+    <div class="glass-box product-card" data-cat="watch" data-name="ساعة ذكية إصدار VIP" data-price="60000">
+      <div class="ribbon">حصري VIP</div>
+      <div class="product-img" onclick="showDetails('ساعة ذكية إصدار VIP', 60000, 'شاشة AMOLED عالية الوضوح، مقاومة للماء مع سوار معدني أنيق.', '⌚')">⌚</div>
+      <div class="stars">★★★★★ (5.0)</div>
+      <div class="product-title" onclick="showDetails('ساعة ذكية إصدار VIP', 60000, 'شاشة AMOLED عالية الوضوح، مقاومة للماء مع سوار معدني أنيق.', '⌚')">ساعة ذكية إصدار VIP</div>
+      <div class="price-box">
+        <span class="old-price">75,000 د.ع</span>
+        <span class="product-price">60,000 د.ع</span>
+      </div>
+      <button class="add-btn" onclick="addToCart('ساعة ذكية إصدار VIP', 60000)">+</button>
       <div class="clear"></div>
     </div>
 
-    <div class="glass-box product-card" data-cat="acc" data-name="حقيبة ظهر عصرية" data-price="30000">
-      <div class="product-img">🎒</div>
-      <div class="product-title">حقيبة ظهر عصرية</div>
-      <div class="product-price">30,000 د.ع</div>
-      <button class="add-btn" onclick="addToCart('حقيبة ظهر عصرية', 30000)">+</button>
+    <div class="glass-box product-card" data-cat="acc" data-name="حقيبة ظهر رجالية فاخرة" data-price="30000">
+      <div class="ribbon">جديد</div>
+      <div class="product-img" onclick="showDetails('حقيبة ظهر رجالية فاخرة', 30000, 'خامة مقاومة للماء والتمزق مع منفذ شحن USB وتصميم مريح للظهر.', '🎒')">🎒</div>
+      <div class="stars">★★★★☆ (4.8)</div>
+      <div class="product-title" onclick="showDetails('حقيبة ظهر رجالية فاخرة', 30000, 'خامة مقاومة للماء والتمزق مع منفذ شحن USB وتصميم مريح للظهر.', '🎒')">حقيبة ظهر رجالية فاخرة</div>
+      <div class="price-box">
+        <span class="old-price">38,000 د.ع</span>
+        <span class="product-price">30,000 د.ع</span>
+      </div>
+      <button class="add-btn" onclick="addToCart('حقيبة ظهر رجالية فاخرة', 30000)">+</button>
       <div class="clear"></div>
     </div>
 
-    <div class="glass-box product-card" data-cat="tech" data-name="باور بانك شحن سريع" data-price="35000">
-      <div class="product-img">🔋</div>
-      <div class="product-title">باور بانك شحن سريع</div>
-      <div class="product-price">35,000 د.ع</div>
-      <button class="add-btn" onclick="addToCart('باور بانك شحن سريع', 35000)">+</button>
+    <div class="glass-box product-card" data-cat="tech" data-name="باور بانك 20000 شحن سريع" data-price="35000">
+      <div class="ribbon">ضمان سنة</div>
+      <div class="product-img" onclick="showDetails('باور بانك 20000 شحن سريع', 35000, 'سعة حقيقية 20,000 ملي أمبير مع شاشة رقمية ونظام حماية ذكي.', '🔋')">🔋</div>
+      <div class="stars">★★★★★ (4.9)</div>
+      <div class="product-title" onclick="showDetails('باور بانك 20000 شحن سريع', 35000, 'سعة حقيقية 20,000 ملي أمبير مع شاشة رقمية ونظام حماية ذكي.', '🔋')">باور بانك 20000 شحن سريع</div>
+      <div class="price-box">
+        <span class="old-price">42,000 د.ع</span>
+        <span class="product-price">35,000 د.ع</span>
+      </div>
+      <button class="add-btn" onclick="addToCart('باور بانك 20000 شحن سريع', 35000)">+</button>
       <div class="clear"></div>
     </div>
   </div>
 
+  <!-- الشريط السفلي -->
   <div class="bottom-bar">
     <button class="order-btn" id="cartBtn" onclick="openCart()">السلة فارغة (0) - عرض السلة</button>
   </div>
 
-  <!-- نافذة تفاصيل السلة -->
-  <div class="cart-modal" id="cartModal">
+  <!-- نافذة تفاصيل المنتج VIP -->
+  <div class="modal-bg" id="detailsModal">
+    <div class="glass-box" style="text-align:center;">
+      <button class="close-btn" onclick="closeDetails()">إغلاق ✕</button>
+      <div style="font-size:15px; font-weight:bold; color:#0f172a; padding-top:2px; text-align:right;">تفاصيل المنتج</div>
+      <div class="clear"></div>
+      <hr style="border:0; border-top:1px solid #cbd5e1; margin:8px 0;">
+      <div id="detIcon" style="font-size:65px; background:#f8fafc; border-radius:6px; padding:16px; border:1px solid #fff; margin:6px 0;"></div>
+      <div id="detTitle" style="font-size:18px; font-weight:bold; color:#0f172a; margin:6px 0;"></div>
+      <div id="detDesc" style="font-size:13px; color:#475569; margin:6px 0; line-height:1.5;"></div>
+      <div id="detPrice" style="font-size:17px; font-weight:bold; color:#0f172a; margin:8px 0;"></div>
+      <button class="order-btn" id="detAddBtn" style="width:100%;">إضافة إلى السلة +</button>
+    </div>
+  </div>
+
+  <!-- نافذة سلة المشتريات -->
+  <div class="modal-bg" id="cartModal">
     <div class="glass-box">
       <button class="close-btn" onclick="closeCart()">إغلاق ✕</button>
-      <div style="font-size:17px; font-weight:bold; color:#0f172a; padding-top:2px;">سلة المشتريات</div>
+      <div style="font-size:17px; font-weight:bold; color:#0f172a; padding-top:2px;">سلة مشتريات VIP</div>
       <div class="clear"></div>
       <hr style="border:0; border-top:1px solid #cbd5e1; margin:8px 0;">
       
@@ -321,8 +439,24 @@
     if (cart.length === 0) {
       btn.innerText = "السلة فارغة (0) - عرض السلة";
     } else {
-      btn.innerText = "عرض السلة (" + cart.length + ") - " + total.toLocaleString() + " د.ع";
+      btn.innerText = "عرض سلة VIP (" + cart.length + ") - " + total.toLocaleString() + " د.ع";
     }
+  }
+
+  function showDetails(name, price, desc, icon) {
+    document.getElementById("detIcon").innerText = icon;
+    document.getElementById("detTitle").innerText = name;
+    document.getElementById("detDesc").innerText = desc;
+    document.getElementById("detPrice").innerText = "السعر: " + price.toLocaleString() + " د.ع";
+    document.getElementById("detAddBtn").onclick = function() {
+      addToCart(name, price);
+      closeDetails();
+    };
+    document.getElementById("detailsModal").style.display = "block";
+  }
+
+  function closeDetails() {
+    document.getElementById("detailsModal").style.display = "none";
   }
 
   function openCart() {
@@ -363,7 +497,7 @@
     }
 
     var total = 0;
-    var msg = "مرحباً، طلب جديد من متجر بشير:%0A%0A";
+    var msg = "مرحباً، طلب جديد من متجر بشير VIP:%0A%0A";
     msg += "👤 الاسم: " + name + "%0A";
     msg += "📍 العنوان: " + address + "%0A%0A";
     msg += "🛒 المنتجات:%0A";
