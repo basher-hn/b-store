@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ar">
+<html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
@@ -18,234 +18,313 @@
     background-attachment: fixed;
     color: #1e293b;
     text-align: right;
-    padding-bottom: 82px;
+    padding-bottom: 95px;
   }
+  /* الزجاجي الثلجي ثلاثي الأبعاد */
   .glass-box {
-    background: rgba(255, 255, 255, 0.78);
+    background: rgba(255, 255, 255, 0.75);
     backdrop-filter: blur(16px);
     -webkit-backdrop-filter: blur(16px);
-    border: 1px solid #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.95);
     border-bottom: 2px solid #cbd5e1;
-    border-radius: 6px;
-    padding: 8px;
-    margin: 6px;
-    box-shadow: 0 8px 20px rgba(71, 85, 105, 0.14), inset 0 2px 3px rgba(255, 255, 255, 1);
+    border-radius: 12px;
+    padding: 10px;
+    margin: 8px 10px;
+    box-shadow: 0 8px 18px rgba(100, 116, 139, 0.12), inset 0 2px 3px rgba(255, 255, 255, 1);
   }
+  
+  /* الهيدر الملكي */
   .vip-header {
-    background: linear-gradient(180deg, #ffffff 0%, #eef2f6 100%);
+    background: linear-gradient(180deg, rgba(255,255,255,0.92) 0%, rgba(241,245,249,0.85) 100%);
+    border: 1px solid #ffffff;
+    border-bottom: 3px solid #cbd5e1;
+    box-shadow: 0 10px 20px rgba(100, 116, 139, 0.14), inset 0 3px 4px rgba(255,255,255,1);
     position: relative;
-    overflow: hidden;
+    border-radius: 15px;
+    margin-top: 12px;
+    padding: 14px 10px;
   }
   .vip-badge {
     float: left;
-    background: linear-gradient(135deg, #334155 0%, #0f172a 50%, #475569 100%);
+    background: linear-gradient(135deg, #475569 0%, #1e293b 50%, #334155 100%);
     color: #f8fafc;
-    border: 1px solid #94a3b8;
-    border-radius: 6px;
-    padding: 4px 10px;
-    font-size: 12px;
+    border: 1.5px solid #94a3b8;
+    border-radius: 10px;
+    padding: 6px 12px;
+    font-size: 11px;
     font-weight: bold;
-    letter-spacing: 1px;
-    box-shadow: 0 3px 8px rgba(15, 23, 42, 0.25), inset 0 1px 1px rgba(255,255,255,0.4);
+    letter-spacing: 0.5px;
+    box-shadow: 0 4px 8px rgba(15, 23, 42, 0.2), inset 0 1px 1px rgba(255,255,255,0.4);
+    text-align: center;
+  }
+  .vip-badge div {
+    font-size: 14px;
+    margin-bottom: -2px;
   }
   .store-title {
-    font-size: 19px;
+    font-size: 32px;
     font-weight: bold;
-    color: #0f172a;
-    text-shadow: 0 1px 0 #ffffff;
+    color: #1e293b;
+    letter-spacing: -1px;
+    margin: 0;
+    line-height: 1.1;
   }
   .store-sub {
-    font-size: 11px;
+    font-size: 12px;
     color: #64748b;
-    margin-top: 2px;
+    margin-top: 4px;
+    font-weight: bold;
   }
+
+  /* البنر الترويجي VIP */
   .vip-banner {
-    background: linear-gradient(135deg, #334155 0%, #1e293b 60%, #0f172a 100%);
+    background: linear-gradient(135deg, #3c4858 0%, #2b3644 60%, #1e293b 100%);
     color: #ffffff;
-    border: 1px solid #94a3b8;
-    border-bottom: 3px solid #020617;
-    box-shadow: 0 10px 22px rgba(15, 23, 42, 0.25), inset 0 1px 2px rgba(255,255,255,0.35);
-    position: relative;
+    border: 1.5px solid #64748b;
+    border-bottom: 4px solid #0f172a;
+    border-radius: 14px;
+    box-shadow: 0 12px 24px rgba(15, 23, 42, 0.22), inset 0 2px 2px rgba(255,255,255,0.35);
+    text-align: center;
+    padding: 15px 10px;
+    margin: 12px 10px;
   }
   .banner-tag {
     display: inline-block;
-    background: rgba(255, 255, 255, 0.15);
-    border: 1px solid rgba(255, 255, 255, 0.35);
-    border-radius: 6px;
-    padding: 2px 8px;
-    font-size: 11px;
-    margin-bottom: 4px;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1.5px solid rgba(255, 255, 255, 0.3);
+    border-radius: 10px;
+    padding: 4px 14px;
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 8px;
+    letter-spacing: 0.5px;
   }
   .banner-title {
-    font-size: 16px;
-    font-weight: bold;
-    margin-bottom: 3px;
+    font-size: 14px;
+    font-weight: normal;
+    color: #e2e8f0;
+    line-height: 1.5;
   }
-  .banner-desc {
-    font-size: 12px;
-    color: #cbd5e1;
+
+  /* المؤشر الدائري تحت البنر */
+  .banner-dots {
+    text-align: center;
+    margin-top: -6px;
+    margin-bottom: 12px;
   }
-  .search-input, .modal-input {
-    width: 100%;
-    background: rgba(248, 250, 252, 0.95);
-    border: 1px solid #cbd5e1;
-    border-top: 1px solid #94a3b8;
+  .dot {
+    display: inline-block;
+    width: 6px;
+    height: 6px;
+    background: #cbd5e1;
+    border-radius: 50%;
+    margin: 0 2px;
+  }
+  .dot.active {
+    width: 14px;
     border-radius: 6px;
-    padding: 8px;
-    color: #0f172a;
+    background: #475569;
+  }
+
+  /* مربع البحث */
+  .search-container {
+    margin: 12px 10px;
+  }
+  .search-input {
+    width: 100%;
+    background: rgba(248, 250, 252, 0.85);
+    border: 1.5px solid #cbd5e1;
+    border-radius: 20px;
+    padding: 12px 16px;
+    color: #1e293b;
     text-align: right;
     font-size: 14px;
     outline: none;
-    box-shadow: inset 0 2px 4px rgba(148, 163, 184, 0.22);
+    box-shadow: inset 0 2px 5px rgba(148, 163, 184, 0.15), 0 1px 2px #fff;
     -webkit-user-select: text;
     user-select: text;
   }
-  .modal-input {
-    margin: 6px 0;
+  .search-input::placeholder {
+    color: #94a3b8;
   }
+
+  /* الأقسام */
   .cats {
     text-align: center;
     white-space: nowrap;
     overflow-x: auto;
-    padding: 2px 0;
+    padding: 4px 10px;
+    margin-bottom: 8px;
+    -webkit-overflow-scrolling: touch;
+  }
+  .cats::-webkit-scrollbar {
+    display: none;
   }
   .cat-item {
     display: inline-block;
     background: linear-gradient(180deg, #ffffff 0%, #f1f5f9 100%);
     color: #334155;
-    border: 1px solid #ffffff;
-    border-bottom: 2px solid #cbd5e1;
-    border-radius: 6px;
-    padding: 8px 14px;
-    margin: 6px 4px;
+    border: 1px solid #e2e8f0;
+    border-bottom: 2.5px solid #cbd5e1;
+    border-radius: 10px;
+    padding: 9px 15px;
+    margin-left: 6px;
     font-size: 13px;
     font-weight: bold;
-    box-shadow: 0 4px 10px rgba(100, 116, 139, 0.14);
+    box-shadow: 0 4px 8px rgba(148, 163, 184, 0.12);
     cursor: pointer;
   }
   .cat-item.active {
-    background: linear-gradient(180deg, #475569 0%, #0f172a 100%);
+    background: linear-gradient(180deg, #475569 0%, #2d3748 100%);
     color: #ffffff;
-    border: 1px solid #64748b;
-    border-bottom: 2px solid #020617;
-    box-shadow: 0 5px 12px rgba(15, 23, 42, 0.3), inset 0 1px 1px rgba(255,255,255,0.35);
+    border: 1.5px solid #475569;
+    border-bottom: 3px solid #1e293b;
+    box-shadow: 0 5px 12px rgba(30, 41, 59, 0.25), inset 0 1px 1px rgba(255,255,255,0.25);
   }
+
+  /* المنتجات */
   .products-grid {
     text-align: center;
     font-size: 0;
+    padding: 0 5px;
   }
   .product-card {
     display: inline-block;
-    width: 46%;
+    width: 47%;
     vertical-align: top;
     font-size: 14px;
     text-align: right;
     position: relative;
+    border-radius: 14px;
+    margin: 5px;
+    padding: 10px;
+    box-shadow: 0 8px 16px rgba(148, 163, 184, 0.15), inset 0 2px 3px #fff;
+    border-bottom: 3.5px solid #cbd5e1;
   }
   .ribbon {
     position: absolute;
-    top: 12px;
-    right: 12px;
-    background: linear-gradient(180deg, #334155, #0f172a);
+    top: 14px;
+    right: 14px;
+    background: linear-gradient(180deg, #475569, #1e293b);
     color: #ffffff;
-    font-size: 10px;
+    font-size: 9px;
     font-weight: bold;
-    padding: 2px 6px;
+    padding: 3px 8px;
     border-radius: 6px;
-    border: 1px solid #94a3b8;
-    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    border: 1px solid #cbd5e1;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.12);
+    z-index: 5;
+  }
+  .product-img-box {
+    width: 100%;
+    height: 125px;
+    background: linear-gradient(145deg, #ffffff, #eef2f6);
+    border: 1.5px solid #fff;
+    border-radius: 12px;
+    margin-bottom: 10px;
+    box-shadow: inset 0 2px 6px rgba(148, 163, 184, 0.15), 0 3px 6px rgba(148, 163, 184, 0.1);
+    position: relative;
+    cursor: pointer;
+    overflow: hidden;
   }
   .product-img {
-    width: 100%;
-    height: 115px;
-    background: linear-gradient(145deg, #ffffff, #e2e8f0);
-    border: 1px solid #ffffff;
-    border-radius: 6px;
-    margin-bottom: 6px;
-    text-align: center;
-    line-height: 115px;
-    font-size: 44px;
-    box-shadow: inset 0 2px 6px rgba(148, 163, 184, 0.25), 0 2px 5px rgba(255,255,255,0.9);
-    cursor: pointer;
+    width: auto;
+    height: 90px;
+    margin-top: 18px;
+    object-fit: contain;
+    mix-blend-mode: multiply;
   }
   .stars {
-    font-size: 11px;
-    color: #64748b;
-    margin-bottom: 3px;
+    font-size: 10px;
+    color: #475569;
+    margin-bottom: 4px;
+    letter-spacing: 0.5px;
   }
   .product-title {
     font-weight: bold;
-    color: #0f172a;
-    font-size: 13px;
-    margin-bottom: 6px;
-    height: 34px;
+    color: #1e293b;
+    font-size: 12px;
+    margin-bottom: 8px;
+    height: 32px;
+    line-height: 1.4;
     overflow: hidden;
     cursor: pointer;
   }
-  .price-box {
-    display: inline-block;
+  .price-section {
+    float: right;
+    margin-top: 4px;
   }
   .old-price {
-    font-size: 10px;
+    font-size: 9px;
     color: #94a3b8;
     text-decoration: line-through;
     display: block;
+    margin-bottom: -1px;
+    letter-spacing: -0.5px;
   }
   .product-price {
-    color: #0f172a;
+    color: #1e293b;
     font-weight: bold;
     font-size: 13px;
+    letter-spacing: -0.5px;
   }
   .add-btn {
     float: left;
     background: linear-gradient(180deg, #475569 0%, #1e293b 100%);
     color: #ffffff;
-    border: 1px solid #94a3b8;
-    border-bottom: 2px solid #0f172a;
-    border-radius: 6px;
-    padding: 6px 12px;
-    margin-top: 2px;
+    border: 1.5px solid #475569;
+    border-bottom: 3px solid #0f172a;
+    border-radius: 8px;
+    padding: 8px 12px;
+    margin-top: 4px;
     font-weight: bold;
-    font-size: 15px;
-    box-shadow: 0 4px 10px rgba(30, 41, 59, 0.25), inset 0 1px 1px rgba(255,255,255,0.4);
+    font-size: 14px;
+    box-shadow: 0 4px 8px rgba(30, 41, 59, 0.22), inset 0 1px 1px rgba(255,255,255,0.3);
     cursor: pointer;
   }
   .add-btn:active {
     transform: translateY(2px);
+    box-shadow: 0 1px 2px rgba(0,0,0,0.1);
   }
   .clear {
     clear: both;
   }
+
+  /* الشريط السفلي والزر */
   .bottom-bar {
     position: fixed;
     bottom: 0;
     left: 0;
     right: 0;
-    background: rgba(255, 255, 255, 0.9);
+    background: rgba(255, 255, 255, 0.72);
     backdrop-filter: blur(18px);
     -webkit-backdrop-filter: blur(18px);
     border-top: 1px solid #ffffff;
-    box-shadow: 0 -6px 18px rgba(71, 85, 105, 0.16);
-    padding: 8px;
+    box-shadow: 0 -8px 24px rgba(100, 116, 139, 0.12);
+    padding: 10px;
     text-align: center;
     z-index: 99;
   }
   .order-btn {
     width: 96%;
-    background: linear-gradient(180deg, #334155 0%, #0f172a 100%);
+    max-width: 500px;
+    background: linear-gradient(180deg, #475569 0%, #1e293b 100%);
     color: #ffffff;
     font-weight: bold;
-    font-size: 15px;
-    border: 1px solid #64748b;
-    border-bottom: 2px solid #020617;
-    border-radius: 6px;
-    padding: 9px;
-    box-shadow: 0 5px 14px rgba(15, 23, 42, 0.3), inset 0 1px 1px rgba(255,255,255,0.35);
+    font-size: 14px;
+    border: 1.5px solid #475569;
+    border-bottom: 3.5px solid #0f172a;
+    border-radius: 20px;
+    padding: 11px;
+    box-shadow: 0 6px 14px rgba(30, 41, 59, 0.2), inset 0 2px 2px rgba(255,255,255,0.3);
     cursor: pointer;
+    letter-spacing: 0.5px;
   }
   .order-btn:active {
     transform: translateY(2px);
   }
+
+  /* النوافذ المنبثقة */
   .modal-bg {
     display: none;
     position: fixed;
@@ -253,7 +332,7 @@
     left: 0;
     right: 0;
     bottom: 0;
-    background: rgba(226, 232, 240, 0.88);
+    background: rgba(226, 232, 240, 0.82);
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
     z-index: 999;
@@ -261,13 +340,14 @@
     padding-top: 18px;
   }
   .cart-item-row {
-    background: rgba(255, 255, 255, 0.9);
-    border: 1px solid #cbd5e1;
-    border-radius: 6px;
-    padding: 8px;
-    margin: 6px 0;
-    font-size: 14px;
+    background: rgba(255, 255, 255, 0.95);
+    border: 1.5px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 10px;
+    margin: 8px 0;
+    font-size: 13px;
     color: #1e293b;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.02);
   }
   .del-btn {
     float: left;
@@ -275,8 +355,8 @@
     color: #fff;
     border: none;
     border-radius: 6px;
-    padding: 4px 10px;
-    font-size: 12px;
+    padding: 5px 12px;
+    font-size: 11px;
     font-weight: bold;
     cursor: pointer;
   }
@@ -294,23 +374,34 @@
 </head>
 <body>
 
-  <!-- الهيدر الملكي VIP -->
+  <!-- هيدر VIP فخم -->
   <div class="glass-box vip-header">
-    <span class="vip-badge">VIP STORE</span>
-    <div class="store-title">متجر بشير</div>
+    <span class="vip-badge">
+      VIP<div>STORE</div>
+    </span>
+    <h1 class="store-title">متجر بشير</h1>
     <div class="store-sub">تشكيلة حصرية • توصيل سريع لجميع المحافظات</div>
     <div class="clear"></div>
   </div>
 
-  <!-- بنر العروض الفاخر -->
-  <div class="glass-box vip-banner">
-    <div class="banner-tag">✦ عرض VIP خاص</div>
-    <div class="banner-title">خصومات حصرية على التشكيلة الجديدة</div>
-    <div class="banner-desc">اطلب الآن مباشرة عبر الواتساب مع خدمة الدفع عند الاستلام</div>
+  <!-- بنر العروض الـ 3D -->
+  <div class="vip-banner">
+    <div class="banner-tag">✦ عرض VIP خاص ✦</div>
+    <div class="banner-title">
+      خصومات حصرية على التشكيلة الجديدة<br>
+      اطلب الآن مباشرة عبر الواتساب.
+    </div>
   </div>
 
-  <!-- مربع البحث -->
-  <div class="glass-box">
+  <!-- النقاط السفلى -->
+  <div class="banner-dots">
+    <span class="dot active"></span>
+    <span class="dot"></span>
+    <span class="dot"></span>
+  </div>
+
+  <!-- البحث -->
+  <div class="search-container">
     <input type="text" class="search-input" id="searchBox" placeholder="ابحث في متجر VIP..." onkeyup="filterProducts()">
   </div>
 
@@ -322,14 +413,16 @@
     <div class="cat-item" onclick="filterCat('acc', this)">إكسسوارات</div>
   </div>
 
-  <!-- شبكة المنتجات -->
+  <!-- شبكة المنتجات (صور حقيقية عالية الجودة) -->
   <div class="products-grid" id="productsList">
     <div class="glass-box product-card" data-cat="tech" data-name="سماعة رأس لاسلكية برو" data-price="45000">
       <div class="ribbon">الأكثر مبيعاً</div>
-      <div class="product-img" onclick="showDetails('سماعة رأس لاسلكية برو', 45000, 'صوت نقي عالي الدقة مع عزل ضوضاء وبطارية تدوم 30 ساعة.', '🎧')">🎧</div>
-      <div class="stars">★★★★★ (4.9)</div>
-      <div class="product-title" onclick="showDetails('سماعة رأس لاسلكية برو', 45000, 'صوت نقي عالي الدقة مع عزل ضوضاء وبطارية تدوم 30 ساعة.', '🎧')">سماعة رأس لاسلكية برو</div>
-      <div class="price-box">
+      <div class="product-img-box" onclick="showDetails('سماعة رأس لاسلكية برو', 45000, 'صوت نقي عالي الدقة مع عزل ضوضاء وبطارية تدوم 30 ساعة.', 'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?q=80&w=260&auto=format&fit=crop')">
+        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?q=80&w=260&auto=format&fit=crop" class="product-img" alt="سماعة">
+      </div>
+      <div class="stars">★★★★★</div>
+      <div class="product-title" onclick="showDetails('سماعة رأس لاسلكية برو', 45000, 'صوت نقي عالي الدقة مع عزل ضوضاء وبطارية تدوم 30 ساعة.', 'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?q=80&w=260&auto=format&fit=crop')">سماعة رأس لاسلكية برو</div>
+      <div class="price-section">
         <span class="old-price">55,000 د.ع</span>
         <span class="product-price">45,000 د.ع</span>
       </div>
@@ -337,42 +430,18 @@
       <div class="clear"></div>
     </div>
 
-    <div class="glass-box product-card" data-cat="watch" data-name="ساعة ذكية إصدار VIP" data-price="60000">
+    <div class="glass-box product-card" data-cat="watch" data-name="ساعة ذكية إصدار VIP" data-price="45000">
       <div class="ribbon">حصري VIP</div>
-      <div class="product-img" onclick="showDetails('ساعة ذكية إصدار VIP', 60000, 'شاشة AMOLED عالية الوضوح، مقاومة للماء مع سوار معدني أنيق.', '⌚')">⌚</div>
-      <div class="stars">★★★★★ (5.0)</div>
-      <div class="product-title" onclick="showDetails('ساعة ذكية إصدار VIP', 60000, 'شاشة AMOLED عالية الوضوح، مقاومة للماء مع سوار معدني أنيق.', '⌚')">ساعة ذكية إصدار VIP</div>
-      <div class="price-box">
-        <span class="old-price">75,000 د.ع</span>
-        <span class="product-price">60,000 د.ع</span>
+      <div class="product-img-box" onclick="showDetails('ساعة ذكية إصدار VIP', 45000, 'شاشة AMOLED عالية الوضوح، مقاومة للماء مع سوار معدني أنيق ومريح.', 'https://images.unsplash.com/photo-1523275335684-37898b6baf30?q=80&w=260&auto=format&fit=crop')">
+        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?q=80&w=260&auto=format&fit=crop" class="product-img" alt="ساعة">
       </div>
-      <button class="add-btn" onclick="addToCart('ساعة ذكية إصدار VIP', 60000)">+</button>
-      <div class="clear"></div>
-    </div>
-
-    <div class="glass-box product-card" data-cat="acc" data-name="حقيبة ظهر رجالية فاخرة" data-price="30000">
-      <div class="ribbon">جديد</div>
-      <div class="product-img" onclick="showDetails('حقيبة ظهر رجالية فاخرة', 30000, 'خامة مقاومة للماء والتمزق مع منفذ شحن USB وتصميم مريح للظهر.', '🎒')">🎒</div>
-      <div class="stars">★★★★☆ (4.8)</div>
-      <div class="product-title" onclick="showDetails('حقيبة ظهر رجالية فاخرة', 30000, 'خامة مقاومة للماء والتمزق مع منفذ شحن USB وتصميم مريح للظهر.', '🎒')">حقيبة ظهر رجالية فاخرة</div>
-      <div class="price-box">
-        <span class="old-price">38,000 د.ع</span>
-        <span class="product-price">30,000 د.ع</span>
+      <div class="stars">★★★★★</div>
+      <div class="product-title" onclick="showDetails('ساعة ذكية إصدار VIP', 45000, 'شاشة AMOLED عالية الوضوح، مقاومة للماء مع سوار معدني أنيق ومريح.', 'https://images.unsplash.com/photo-1523275335684-37898b6baf30?q=80&w=260&auto=format&fit=crop')">ساعة ذكية إصدار VIP</div>
+      <div class="price-section">
+        <span class="old-price">55,000 د.ع</span>
+        <span class="product-price">45,000 د.ع</span>
       </div>
-      <button class="add-btn" onclick="addToCart('حقيبة ظهر رجالية فاخرة', 30000)">+</button>
-      <div class="clear"></div>
-    </div>
-
-    <div class="glass-box product-card" data-cat="tech" data-name="باور بانك 20000 شحن سريع" data-price="35000">
-      <div class="ribbon">ضمان سنة</div>
-      <div class="product-img" onclick="showDetails('باور بانك 20000 شحن سريع', 35000, 'سعة حقيقية 20,000 ملي أمبير مع شاشة رقمية ونظام حماية ذكي.', '🔋')">🔋</div>
-      <div class="stars">★★★★★ (4.9)</div>
-      <div class="product-title" onclick="showDetails('باور بانك 20000 شحن سريع', 35000, 'سعة حقيقية 20,000 ملي أمبير مع شاشة رقمية ونظام حماية ذكي.', '🔋')">باور بانك 20000 شحن سريع</div>
-      <div class="price-box">
-        <span class="old-price">42,000 د.ع</span>
-        <span class="product-price">35,000 د.ع</span>
-      </div>
-      <button class="add-btn" onclick="addToCart('باور بانك 20000 شحن سريع', 35000)">+</button>
+      <button class="add-btn" onclick="addToCart('ساعة ذكية إصدار VIP', 45000)">+</button>
       <div class="clear"></div>
     </div>
   </div>
@@ -382,37 +451,39 @@
     <button class="order-btn" id="cartBtn" onclick="openCart()">السلة فارغة (0) - عرض السلة</button>
   </div>
 
-  <!-- نافذة تفاصيل المنتج VIP -->
+  <!-- نافذة تفاصيل المنتج -->
   <div class="modal-bg" id="detailsModal">
-    <div class="glass-box" style="text-align:center;">
+    <div class="glass-box" style="text-align:center; padding:15px; border-radius:14px;">
       <button class="close-btn" onclick="closeDetails()">إغلاق ✕</button>
-      <div style="font-size:15px; font-weight:bold; color:#0f172a; padding-top:2px; text-align:right;">تفاصيل المنتج</div>
+      <div style="font-size:15px; font-weight:bold; color:#1e293b; padding-top:2px; text-align:right;">تفاصيل المنتج</div>
       <div class="clear"></div>
-      <hr style="border:0; border-top:1px solid #cbd5e1; margin:8px 0;">
-      <div id="detIcon" style="font-size:65px; background:#f8fafc; border-radius:6px; padding:16px; border:1px solid #fff; margin:6px 0;"></div>
-      <div id="detTitle" style="font-size:18px; font-weight:bold; color:#0f172a; margin:6px 0;"></div>
-      <div id="detDesc" style="font-size:13px; color:#475569; margin:6px 0; line-height:1.5;"></div>
-      <div id="detPrice" style="font-size:17px; font-weight:bold; color:#0f172a; margin:8px 0;"></div>
-      <button class="order-btn" id="detAddBtn" style="width:100%;">إضافة إلى السلة +</button>
+      <hr style="border:0; border-top:1.5px solid #cbd5e1; margin:10px 0;">
+      <div style="background:#f8fafc; border-radius:12px; padding:15px; border:1.5px solid #fff; margin:6px 0; box-shadow: inset 0 2px 6px rgba(0,0,0,0.03);">
+        <img id="detImg" src="" style="height:120px; object-fit:contain; mix-blend-mode:multiply;" alt="منتج">
+      </div>
+      <div id="detTitle" style="font-size:18px; font-weight:bold; color:#1e293b; margin:10px 0;"></div>
+      <div id="detDesc" style="font-size:13px; color:#475569; margin:10px 0; line-height:1.5; padding:0 10px;"></div>
+      <div id="detPrice" style="font-size:16px; font-weight:bold; color:#1e293b; margin:12px 0 6px 0;"></div>
+      <button class="order-btn" id="detAddBtn" style="width:100%; margin-top:8px;">إضافة إلى السلة +</button>
     </div>
   </div>
 
   <!-- نافذة سلة المشتريات -->
   <div class="modal-bg" id="cartModal">
-    <div class="glass-box">
+    <div class="glass-box" style="padding:15px; border-radius:14px;">
       <button class="close-btn" onclick="closeCart()">إغلاق ✕</button>
-      <div style="font-size:17px; font-weight:bold; color:#0f172a; padding-top:2px;">سلة مشتريات VIP</div>
+      <div style="font-size:17px; font-weight:bold; color:#1e293b; padding-top:2px;">سلة مشتريات VIP</div>
       <div class="clear"></div>
-      <hr style="border:0; border-top:1px solid #cbd5e1; margin:8px 0;">
+      <hr style="border:0; border-top:1.5px solid #cbd5e1; margin:10px 0;">
       
       <div id="cartItemsList"></div>
       
-      <div id="cartTotalText" style="font-weight:bold; color:#0f172a; margin:8px 0; font-size:16px;"></div>
+      <div id="cartTotalText" style="font-weight:bold; color:#1e293b; margin:12px 0; font-size:15px;"></div>
       
       <input type="text" class="modal-input" id="custName" placeholder="اسم الزبون الكامل">
       <input type="text" class="modal-input" id="custAddress" placeholder="المحافظة / المنطقة / أقرب نقطة دالة">
       
-      <button class="order-btn" style="width:100%; margin-top:6px;" onclick="sendWhatsApp()">تأكيد وإرسال الطلب عبر واتساب</button>
+      <button class="order-btn" style="width:100%; margin-top:12px; border-radius:20px;" onclick="sendWhatsApp()">تأكيد وإرسال الطلب عبر واتساب</button>
     </div>
   </div>
 
@@ -443,8 +514,8 @@
     }
   }
 
-  function showDetails(name, price, desc, icon) {
-    document.getElementById("detIcon").innerText = icon;
+  function showDetails(name, price, desc, imgSrc) {
+    document.getElementById("detImg").src = imgSrc;
     document.getElementById("detTitle").innerText = name;
     document.getElementById("detDesc").innerText = desc;
     document.getElementById("detPrice").innerText = "السعر: " + price.toLocaleString() + " د.ع";
@@ -480,7 +551,7 @@
       total += cart[i].price;
       html += '<div class="cart-item-row">';
       html += '<button class="del-btn" onclick="removeFromCart(' + i + ')">حذف</button>';
-      html += '<b>' + cart[i].name + '</b><br><span style="color:#475569; font-size:13px;">' + cart[i].price.toLocaleString() + ' د.ع</span>';
+      html += '<b>' + cart[i].name + '</b><br><span style="color:#475569; font-size:12px; font-weight:bold;">' + cart[i].price.toLocaleString() + ' د.ع</span>';
       html += '<div class="clear"></div></div>';
     }
     list.innerHTML = html;
