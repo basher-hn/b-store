@@ -20,7 +20,6 @@
     text-align: right;
     padding-bottom: 85px;
   }
-  /* البطاقة الزجاجية الثلجية المجسمة */
   .glass-box {
     background: rgba(255, 255, 255, 0.78);
     backdrop-filter: blur(16px);
@@ -32,13 +31,10 @@
     margin: 6px;
     box-shadow: 0 6px 16px rgba(71, 85, 105, 0.16), inset 0 2px 3px rgba(255, 255, 255, 1);
   }
-
-  /* الهيدر الملكي مع شارة VIP الدائرية */
   .vip-header {
     background: linear-gradient(180deg, #ffffff 0%, #e2e8f0 100%);
     text-align: center;
     padding-top: 12px;
-    position: relative;
   }
   .vip-crown-circle {
     width: 68px;
@@ -51,24 +47,9 @@
     text-align: center;
     padding-top: 10px;
   }
-  .vip-crown-icon {
-    font-size: 13px;
-    line-height: 1;
-    color: #334155;
-  }
-  .vip-crown-text {
-    font-size: 17px;
-    font-weight: bold;
-    color: #0f172a;
-    letter-spacing: 1px;
-    line-height: 1.1;
-  }
-  .vip-crown-sub {
-    font-size: 8px;
-    font-weight: bold;
-    color: #334155;
-    letter-spacing: 1.5px;
-  }
+  .vip-crown-icon { font-size: 13px; line-height: 1; color: #334155; }
+  .vip-crown-text { font-size: 17px; font-weight: bold; color: #0f172a; letter-spacing: 1px; line-height: 1.1; }
+  .vip-crown-sub { font-size: 8px; font-weight: bold; color: #334155; letter-spacing: 1.5px; }
   .store-title {
     font-size: 24px;
     font-weight: bold;
@@ -76,13 +57,7 @@
     text-shadow: 0 2px 0 #ffffff, 0 4px 8px rgba(100, 116, 139, 0.25);
     margin: 2px 0;
   }
-  .store-sub {
-    font-size: 11px;
-    color: #475569;
-    font-weight: bold;
-  }
-
-  /* بنر العروض البلاتيني 3D */
+  .store-sub { font-size: 11px; color: #475569; font-weight: bold; }
   .vip-banner {
     background: linear-gradient(145deg, #64748b 0%, #334155 55%, #1e293b 100%);
     color: #ffffff;
@@ -103,21 +78,9 @@
     font-size: 12px;
     font-weight: bold;
     margin-bottom: 6px;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
   }
-  .banner-title {
-    font-size: 15px;
-    font-weight: bold;
-    margin-bottom: 4px;
-    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
-  }
-  .banner-desc {
-    font-size: 12px;
-    color: #e2e8f0;
-    line-height: 1.4;
-  }
-
-  /* مربع البحث */
+  .banner-title { font-size: 15px; font-weight: bold; margin-bottom: 4px; }
+  .banner-desc { font-size: 12px; color: #e2e8f0; line-height: 1.4; }
   .search-input, .modal-input {
     width: 100%;
     background: rgba(248, 250, 252, 0.95);
@@ -133,11 +96,7 @@
     -webkit-user-select: text;
     user-select: text;
   }
-  .modal-input {
-    margin: 6px 0;
-  }
-
-  /* شريط الأقسام */
+  .modal-input { margin: 6px 0; }
   .cats {
     text-align: right;
     white-space: nowrap;
@@ -145,9 +104,7 @@
     padding: 2px 4px;
     -webkit-overflow-scrolling: touch;
   }
-  .cats::-webkit-scrollbar {
-    display: none;
-  }
+  .cats::-webkit-scrollbar { display: none; }
   .cat-item {
     display: inline-block;
     background: linear-gradient(180deg, #ffffff 0%, #e2e8f0 100%);
@@ -167,14 +124,8 @@
     color: #ffffff;
     border: 1px solid #94a3b8;
     border-bottom: 2px solid #0f172a;
-    box-shadow: 0 4px 10px rgba(15, 23, 42, 0.3), inset 0 1px 1px rgba(255, 255, 255, 0.35);
   }
-
-  /* شبكة المنتجات */
-  .products-grid {
-    text-align: center;
-    font-size: 0;
-  }
+  .products-grid { text-align: center; font-size: 0; }
   .product-card {
     display: inline-block;
     width: 46.5%;
@@ -194,7 +145,6 @@
     padding: 2px 7px;
     border-radius: 6px;
     border: 1px solid #cbd5e1;
-    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.25);
     z-index: 4;
   }
   .fav-btn {
@@ -210,10 +160,7 @@
     cursor: pointer;
     z-index: 4;
   }
-  .fav-btn.liked {
-    color: #e11d48;
-    border-color: #fda4af;
-  }
+  .fav-btn.liked { color: #e11d48; border-color: #fda4af; }
   .product-img-box {
     width: 100%;
     height: 120px;
@@ -222,22 +169,11 @@
     border-radius: 6px;
     margin-bottom: 6px;
     text-align: center;
-    box-shadow: inset 0 2px 6px rgba(148, 163, 184, 0.25), 0 2px 4px rgba(255, 255, 255, 0.9);
     cursor: pointer;
     overflow: hidden;
   }
-  .product-img {
-    width: 92px;
-    height: 92px;
-    margin-top: 14px;
-    object-fit: contain;
-    mix-blend-mode: multiply;
-  }
-  .stars {
-    font-size: 11px;
-    color: #475569;
-    margin-bottom: 3px;
-  }
+  .product-img { width: 92px; height: 92px; margin-top: 14px; object-fit: contain; mix-blend-mode: multiply; }
+  .stars { font-size: 11px; color: #475569; margin-bottom: 3px; }
   .product-title {
     font-weight: bold;
     color: #0f172a;
@@ -248,20 +184,9 @@
     overflow: hidden;
     cursor: pointer;
   }
-  .price-box {
-    display: inline-block;
-  }
-  .old-price {
-    font-size: 10px;
-    color: #94a3b8;
-    text-decoration: line-through;
-    display: block;
-  }
-  .product-price {
-    color: #0f172a;
-    font-weight: bold;
-    font-size: 13px;
-  }
+  .price-box { display: inline-block; }
+  .old-price { font-size: 10px; color: #94a3b8; text-decoration: line-through; display: block; }
+  .product-price { color: #0f172a; font-weight: bold; font-size: 13px; }
   .add-btn {
     float: left;
     background: linear-gradient(180deg, #e2e8f0 0%, #94a3b8 100%);
@@ -273,22 +198,13 @@
     margin-top: 2px;
     font-weight: bold;
     font-size: 16px;
-    box-shadow: 0 3px 8px rgba(71, 85, 105, 0.25), inset 0 1px 1px #ffffff;
     cursor: pointer;
   }
-  .add-btn:active {
-    transform: translateY(2px);
-  }
-  .clear {
-    clear: both;
-  }
-
-  /* الشريط السفلي الثلجي */
+  .add-btn:active { transform: translateY(2px); }
+  .clear { clear: both; }
   .bottom-bar {
     position: fixed;
-    bottom: 0;
-    left: 0;
-    right: 0;
+    bottom: 0; left: 0; right: 0;
     background: rgba(241, 245, 249, 0.92);
     backdrop-filter: blur(18px);
     -webkit-backdrop-filter: blur(18px);
@@ -308,11 +224,7 @@
     border-bottom: 2px solid #020617;
     border-radius: 6px;
     padding: 9px;
-    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.28), inset 0 1px 1px rgba(255, 255, 255, 0.35);
     cursor: pointer;
-  }
-  .order-btn:active {
-    transform: translateY(2px);
   }
   .fav-bar-btn {
     width: 24%;
@@ -325,18 +237,12 @@
     border-radius: 6px;
     padding: 9px 4px;
     margin-right: 4px;
-    box-shadow: 0 3px 8px rgba(100, 116, 139, 0.18);
     cursor: pointer;
   }
-
-  /* النوافذ المنبثقة */
   .modal-bg {
     display: none;
     position: fixed;
-    top: 0;
-    left: 0;
-    right: 0;
-    bottom: 0;
+    top: 0; left: 0; right: 0; bottom: 0;
     background: rgba(203, 213, 225, 0.88);
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
@@ -363,32 +269,12 @@
     margin: 0 4px;
     cursor: pointer;
   }
-  .del-btn {
-    float: left;
-    background: linear-gradient(180deg, #f87171, #dc2626);
-    color: #fff;
-    border: none;
-    border-radius: 6px;
-    padding: 4px 10px;
-    font-size: 11px;
-    font-weight: bold;
-    cursor: pointer;
-  }
-  .close-btn {
-    float: left;
-    background: #e2e8f0;
-    color: #334155;
-    border: 1px solid #cbd5e1;
-    border-radius: 6px;
-    padding: 4px 10px;
-    font-weight: bold;
-    cursor: pointer;
-  }
+  .del-btn { float: left; background: #dc2626; color: #fff; border: none; border-radius: 6px; padding: 4px 10px; font-size: 11px; font-weight: bold; cursor: pointer; }
+  .close-btn { float: left; background: #e2e8f0; color: #334155; border: 1px solid #cbd5e1; border-radius: 6px; padding: 4px 10px; font-weight: bold; cursor: pointer; }
 </style>
 </head>
 <body>
 
-  <!-- الهيدر الملكي VIP -->
   <div class="glass-box vip-header">
     <div class="vip-crown-circle">
       <div class="vip-crown-icon">♛</div>
@@ -399,19 +285,16 @@
     <div class="store-sub">تشكيلة حصرية • توصيل سريع لجميع المحافظات</div>
   </div>
 
-  <!-- بنر العروض الخاص 3D -->
   <div class="vip-banner">
     <div class="banner-tag">✦ عرض VIP خاص ✦</div>
     <div class="banner-title">خصومات حصرية على التشكيلة الجديدة</div>
     <div class="banner-desc">اطلب الآن مباشرة عبر الواتساب مع خدمة الدفع عند الاستلام</div>
   </div>
 
-  <!-- البحث -->
   <div class="glass-box">
     <input type="text" class="search-input" id="searchBox" placeholder="ابحث في متجر VIP (ساعات، موبايلات، عطور...)" onkeyup="filterProducts()">
   </div>
 
-  <!-- الأقسام -->
   <div class="cats">
     <div class="cat-item active" onclick="filterCat('all', this)">الكل</div>
     <div class="cat-item" onclick="filterCat('watch', this)">ساعات</div>
@@ -422,210 +305,10 @@
     <div class="cat-item" onclick="filterCat('clothes', this)">ملابس</div>
   </div>
 
-  <!-- شبكة المنتجات (12 منتج متكامل) -->
   <div class="products-grid" id="productsList">
-
-    <!-- 1. ساعات -->
-    <div class="glass-box product-card" data-cat="watch" data-name="ساعة ذكية إصدار VIP" data-price="65000">
-      <div class="ribbon">حصري VIP</div>
-      <button class="fav-btn" onclick="toggleFav(this, 'ساعة ذكية إصدار VIP')">♥</button>
-      <div class="product-img-box" onclick="showDetails('ساعة ذكية إصدار VIP', 65000, 'شاشة AMOLED عالية الدقة، مقاومة للماء مع سوار ستانلس ستيل بلاتيني أنيق.', 'https://images.unsplash.com/photo-1523275335684-37898b6baf30?q=80&w=260&auto=format&fit=crop')">
-        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?q=80&w=260&auto=format&fit=crop" class="product-img" alt="ساعة ذكية">
-      </div>
-      <div class="stars">★★★★★ (5.0)</div>
-      <div class="product-title" onclick="showDetails('ساعة ذكية إصدار VIP', 65000, 'شاشة AMOLED عالية الدقة، مقاومة للماء مع سوار ستانلس ستيل بلاتيني أنيق.', 'https://images.unsplash.com/photo-1523275335684-37898b6baf30?q=80&w=260&auto=format&fit=crop')">ساعة ذكية إصدار VIP</div>
-      <div class="price-box">
-        <span class="old-price">80,000 د.ع</span>
-        <span class="product-price">65,000 د.ع</span>
-      </div>
-      <button class="add-btn" onclick="addToCart('ساعة ذكية إصدار VIP', 65000)">+</button>
-      <div class="clear"></div>
-    </div>
-
-    <div class="glass-box product-card" data-cat="watch" data-name="ساعة كرونوغراف فضية ملكية" data-price="120000">
-      <div class="ribbon">فخامة</div>
-      <button class="fav-btn" onclick="toggleFav(this, 'ساعة كرونوغراف فضية ملكية')">♥</button>
-      <div class="product-img-box" onclick="showDetails('ساعة كرونوغراف فضية ملكية', 120000, 'تصميم كلاسيكي مقاوم للخدش بزجاج ياقوتي وهيكل معدني فضي لامع.', 'https://images.unsplash.com/photo-1524592094714-0f0654e20314?q=80&w=260&auto=format&fit=crop')">
-        <img src="https://images.unsplash.com/photo-1524592094714-0f0654e20314?q=80&w=260&auto=format&fit=crop" class="product-img" alt="ساعة كلاسيكية">
-      </div>
-      <div class="stars">★★★★★ (4.9)</div>
-      <div class="product-title" onclick="showDetails('ساعة كرونوغراف فضية ملكية', 120000, 'تصميم كلاسيكي مقاوم للخدش بزجاج ياقوتي وهيكل معدني فضي لامع.', 'https://images.unsplash.com/photo-1524592094714-0f0654e20314?q=80&w=260&auto=format&fit=crop')">ساعة كرونوغراف فضية ملكية</div>
-      <div class="price-box">
-        <span class="old-price">145,000 د.ع</span>
-        <span class="product-price">120,000 د.ع</span>
-      </div>
-      <button class="add-btn" onclick="addToCart('ساعة كرونوغراف فضية ملكية', 120000)">+</button>
-      <div class="clear"></div>
-    </div>
-
-    <!-- 2. موبايلات -->
-    <div class="glass-box product-card" data-cat="phone" data-name="آيفون 15 برو تيتانيوم" data-price="1350000">
-      <div class="ribbon">الأكثر مبيعاً</div>
-      <button class="fav-btn" onclick="toggleFav(this, 'آيفون 15 برو تيتانيوم')">♥</button>
-      <div class="product-img-box" onclick="showDetails('آيفون 15 برو تيتانيوم', 1350000, 'سعة 256 جيجا، هيكل تيتانيوم فضي فائق المتانة وكاميرا احترافية.', 'https://images.unsplash.com/photo-1695048133142-1a20484d2569?q=80&w=260&auto=format&fit=crop')">
-        <img src="https://images.unsplash.com/photo-1695048133142-1a20484d2569?q=80&w=260&auto=format&fit=crop" class="product-img" alt="آيفون">
-      </div>
-      <div class="stars">★★★★★ (5.0)</div>
-      <div class="product-title" onclick="showDetails('آيفون 15 برو تيتانيوم', 1350000, 'سعة 256 جيجا، هيكل تيتانيوم فضي فائق المتانة وكاميرا احترافية.', 'https://images.unsplash.com/photo-1695048133142-1a20484d2569?q=80&w=260&auto=format&fit=crop')">آيفون 15 برو تيتانيوم</div>
-      <div class="price-box">
-        <span class="old-price">1,420,000 د.ع</span>
-        <span class="product-price">1,350,000 د.ع</span>
-      </div>
-      <button class="add-btn" onclick="addToCart('آيفون 15 برو تيتانيوم', 1350000)">+</button>
-      <div class="clear"></div>
-    </div>
-
-    <div class="glass-box product-card" data-cat="phone" data-name="سامسونج S24 الترا فضي" data-price="1280000">
-      <div class="ribbon">حصري VIP</div>
-      <button class="fav-btn" onclick="toggleFav(this, 'سامسونج S24 الترا فضي')">♥</button>
-      <div class="product-img-box" onclick="showDetails('سامسونج S24 الترا فضي', 1280000, 'قلم S-Pen مدمج، زوم بصري خارق ومعالج فائق السرعة للألعاب والأعمال.', 'https://images.unsplash.com/photo-1610945415295-d9bbf067e59c?q=80&w=260&auto=format&fit=crop')">
-        <img src="https://images.unsplash.com/photo-1610945415295-d9bbf067e59c?q=80&w=260&auto=format&fit=crop" class="product-img" alt="سامسونج">
-      </div>
-      <div class="stars">★★★★★ (4.9)</div>
-      <div class="product-title" onclick="showDetails('سامسونج S24 الترا فضي', 1280000, 'قلم S-Pen مدمج، زوم بصري خارق ومعالج فائق السرعة للألعاب والأعمال.', 'https://images.unsplash.com/photo-1610945415295-d9bbf067e59c?q=80&w=260&auto=format&fit=crop')">سامسونج S24 الترا فضي</div>
-      <div class="price-box">
-        <span class="old-price">1,340,000 د.ع</span>
-        <span class="product-price">1,280,000 د.ع</span>
-      </div>
-      <button class="add-btn" onclick="addToCart('سامسونج S24 الترا فضي', 1280000)">+</button>
-      <div class="clear"></div>
-    </div>
-
-    <!-- 3. عطور -->
-    <div class="glass-box product-card" data-cat="perfume" data-name="عطر بلو شانيل الملكي" data-price="95000">
-      <div class="ribbon">الأكثر مبيعاً</div>
-      <button class="fav-btn" onclick="toggleFav(this, 'عطر بلو شانيل الملكي')">♥</button>
-      <div class="product-img-box" onclick="showDetails('عطر بلو شانيل الملكي', 95000, 'عطر رجالي فاخر بتركيز عالي وثبات يدوم 24 ساعة برائحة خشبية منعشة.', 'https://images.unsplash.com/photo-1541643600914-78b084683601?q=80&w=260&auto=format&fit=crop')">
-        <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?q=80&w=260&auto=format&fit=crop" class="product-img" alt="عطر ملكي">
-      </div>
-      <div class="stars">★★★★★ (5.0)</div>
-      <div class="product-title" onclick="showDetails('عطر بلو شانيل الملكي', 95000, 'عطر رجالي فاخر بتركيز عالي وثبات يدوم 24 ساعة برائحة خشبية منعشة.', 'https://images.unsplash.com/photo-1541643600914-78b084683601?q=80&w=260&auto=format&fit=crop')">عطر بلو شانيل الملكي</div>
-      <div class="price-box">
-        <span class="old-price">115,000 د.ع</span>
-        <span class="product-price">95,000 د.ع</span>
-      </div>
-      <button class="add-btn" onclick="addToCart('عطر بلو شانيل الملكي', 95000)">+</button>
-      <div class="clear"></div>
-    </div>
-
-    <div class="glass-box product-card" data-cat="perfume" data-name="عطر سيلفر ماونتن الثلجي" data-price="85000">
-      <div class="ribbon">جديد</div>
-      <button class="fav-btn" onclick="toggleFav(this, 'عطر سيلفر ماونتن الثلجي')">♥</button>
-      <div class="product-img-box" onclick="showDetails('عطر سيلفر ماونتن الثلجي', 85000, 'نفحات ثلجية نقية ممزوجة بالمسك الأبيض والشاي الأخضر لإحساس بالانتعاش.', 'https://images.unsplash.com/photo-1594035910387-fea47794261f?q=80&w=260&auto=format&fit=crop')">
-        <img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?q=80&w=260&auto=format&fit=crop" class="product-img" alt="عطر ثلجي">
-      </div>
-      <div class="stars">★★★★★ (4.8)</div>
-      <div class="product-title" onclick="showDetails('عطر سيلفر ماونتن الثلجي', 85000, 'نفحات ثلجية نقية ممزوجة بالمسك الأبيض والشاي الأخضر لإحساس بالانتعاش.', 'https://images.unsplash.com/photo-1594035910387-fea47794261f?q=80&w=260&auto=format&fit=crop')">عطر سيلفر ماونتن الثلجي</div>
-      <div class="price-box">
-        <span class="old-price">100,000 د.ع</span>
-        <span class="product-price">85,000 د.ع</span>
-      </div>
-      <button class="add-btn" onclick="addToCart('عطر سيلفر ماونتن الثلجي', 85000)">+</button>
-      <div class="clear"></div>
-    </div>
-
-    <!-- 4. سماعات -->
-    <div class="glass-box product-card" data-cat="audio" data-name="سماعة رأس لاسلكية برو" data-price="45000">
-      <div class="ribbon">الأكثر مبيعاً</div>
-      <button class="fav-btn" onclick="toggleFav(this, 'سماعة رأس لاسلكية برو')">♥</button>
-      <div class="product-img-box" onclick="showDetails('سماعة رأس لاسلكية برو', 45000, 'صوت محيطي نقي مع عزل ضوضاء ذكي وبطارية تدوم حتى 35 ساعة.', 'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?q=80&w=260&auto=format&fit=crop')">
-        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?q=80&w=260&auto=format&fit=crop" class="product-img" alt="سماعة رأس">
-      </div>
-      <div class="stars">★★★★★ (4.9)</div>
-      <div class="product-title" onclick="showDetails('سماعة رأس لاسلكية برو', 45000, 'صوت محيطي نقي مع عزل ضوضاء ذكي وبطارية تدوم حتى 35 ساعة.', 'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?q=80&w=260&auto=format&fit=crop')">سماعة رأس لاسلكية برو</div>
-      <div class="price-box">
-        <span class="old-price">55,000 د.ع</span>
-        <span class="product-price">45,000 د.ع</span>
-      </div>
-      <button class="add-btn" onclick="addToCart('سماعة رأس لاسلكية برو', 45000)">+</button>
-      <div class="clear"></div>
-    </div>
-
-    <div class="glass-box product-card" data-cat="audio" data-name="سماعة إيربودز برو الجيل الثاني" data-price="35000">
-      <div class="ribbon">ضمان سنة</div>
-      <button class="fav-btn" onclick="toggleFav(this, 'سماعة إيربودز برو الجيل الثاني')">♥</button>
-      <div class="product-img-box" onclick="showDetails('سماعة إيربودز برو الجيل الثاني', 35000, 'شحن لاسلكي سريع، مايكروفون عالي الوضوح ومقاومة للتعرق والماء.', 'https://images.unsplash.com/photo-1572569511254-d8f925fe2cbb?q=80&w=260&auto=format&fit=crop')">
-        <img src="https://images.unsplash.com/photo-1572569511254-d8f925fe2cbb?q=80&w=260&auto=format&fit=crop" class="product-img" alt="إيربودز">
-      </div>
-      <div class="stars">★★★★★ (4.9)</div>
-      <div class="product-title" onclick="showDetails('سماعة إيربودز برو الجيل الثاني', 35000, 'شحن لاسلكي سريع، مايكروفون عالي الوضوح ومقاومة للتعرق والماء.', 'https://images.unsplash.com/photo-1572569511254-d8f925fe2cbb?q=80&w=260&auto=format&fit=crop')">سماعة إيربودز برو الجيل الثاني</div>
-      <div class="price-box">
-        <span class="old-price">45,000 د.ع</span>
-        <span class="product-price">35,000 د.ع</span>
-      </div>
-      <button class="add-btn" onclick="addToCart('سماعة إيربودز برو الجيل الثاني', 35000)">+</button>
-      <div class="clear"></div>
-    </div>
-
-    <!-- 5. لابتوبات -->
-    <div class="glass-box product-card" data-cat="laptop" data-name="ماك بوك برو فضي M3" data-price="1850000">
-      <div class="ribbon">حصري VIP</div>
-      <button class="fav-btn" onclick="toggleFav(this, 'ماك بوك برو فضي M3')">♥</button>
-      <div class="product-img-box" onclick="showDetails('ماك بوك برو فضي M3', 1850000, 'معالج Apple M3 الجبار، رام 16 جيجا، هارد SSD 512 مع شاشة ريتينا مذهلة.', 'https://images.unsplash.com/photo-1517336714731-489689fd1ca8?q=80&w=260&auto=format&fit=crop')">
-        <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?q=80&w=260&auto=format&fit=crop" class="product-img" alt="ماك بوك">
-      </div>
-      <div class="stars">★★★★★ (5.0)</div>
-      <div class="product-title" onclick="showDetails('ماك بوك برو فضي M3', 1850000, 'معالج Apple M3 الجبار، رام 16 جيجا، هارد SSD 512 مع شاشة ريتينا مذهلة.', 'https://images.unsplash.com/photo-1517336714731-489689fd1ca8?q=80&w=260&auto=format&fit=crop')">ماك بوك برو فضي M3</div>
-      <div class="price-box">
-        <span class="old-price">1,950,000 د.ع</span>
-        <span class="product-price">1,850,000 د.ع</span>
-      </div>
-      <button class="add-btn" onclick="addToCart('ماك بوك برو فضي M3', 1850000)">+</button>
-      <div class="clear"></div>
-    </div>
-
-    <div class="glass-box product-card" data-cat="laptop" data-name="لابتوب ديل XPS الترا نحيف" data-price="1150000">
-      <div class="ribbon">أعمال</div>
-      <button class="fav-btn" onclick="toggleFav(this, 'لابتوب ديل XPS الترا نحيف')">♥</button>
-      <div class="product-img-box" onclick="showDetails('لابتوب ديل XPS الترا نحيف', 1150000, 'هيكل ألمنيوم مصقول، شاشة بدون حواف Core i7 الجيل الحديث وأداء فائق.', 'https://images.unsplash.com/photo-1593642632823-8f785ba67e45?q=80&w=260&auto=format&fit=crop')">
-        <img src="https://images.unsplash.com/photo-1593642632823-8f785ba67e45?q=80&w=260&auto=format&fit=crop" class="product-img" alt="لابتوب ديل">
-      </div>
-      <div class="stars">★★★★★ (4.9)</div>
-      <div class="product-title" onclick="showDetails('لابتوب ديل XPS الترا نحيف', 1150000, 'هيكل ألمنيوم مصقول، شاشة بدون حواف Core i7 الجيل الحديث وأداء فائق.', 'https://images.unsplash.com/photo-1593642632823-8f785ba67e45?q=80&w=260&auto=format&fit=crop')">لابتوب ديل XPS الترا نحيف</div>
-      <div class="price-box">
-        <span class="old-price">1,250,000 د.ع</span>
-        <span class="product-price">1,150,000 د.ع</span>
-      </div>
-      <button class="add-btn" onclick="addToCart('لابتوب ديل XPS الترا نحيف', 1150000)">+</button>
-      <div class="clear"></div>
-    </div>
-
-    <!-- 6. ملابس -->
-    <div class="glass-box product-card" data-cat="clothes" data-name="جاكيت شتوي ثلجي فاخر" data-price="55000">
-      <div class="ribbon">موسمي</div>
-      <button class="fav-btn" onclick="toggleFav(this, 'جاكيت شتوي ثلجي فاخر')">♥</button>
-      <div class="product-img-box" onclick="showDetails('جاكيت شتوي ثلجي فاخر', 55000, 'قماش مبطن عازل للبرد والرياح بتصميم عصري أنيق متوفر بجميع القياسات.', 'https://images.unsplash.com/photo-1551028719-00167b16eac5?q=80&w=260&auto=format&fit=crop')">
-        <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?q=80&w=260&auto=format&fit=crop" class="product-img" alt="جاكيت">
-      </div>
-      <div class="stars">★★★★★ (4.9)</div>
-      <div class="product-title" onclick="showDetails('جاكيت شتوي ثلجي فاخر', 55000, 'قماش مبطن عازل للبرد والرياح بتصميم عصري أنيق متوفر بجميع القياسات.', 'https://images.unsplash.com/photo-1551028719-00167b16eac5?q=80&w=260&auto=format&fit=crop')">جاكيت شتوي ثلجي فاخر</div>
-      <div class="price-box">
-        <span class="old-price">70,000 د.ع</span>
-        <span class="product-price">55,000 د.ع</span>
-      </div>
-      <button class="add-btn" onclick="addToCart('جاكيت شتوي ثلجي فاخر', 55000)">+</button>
-      <div class="clear"></div>
-    </div>
-
-    <div class="glass-box product-card" data-cat="clothes" data-name="هودي قطني رمادي VIP" data-price="32000">
-      <div class="ribbon">جديد</div>
-      <button class="fav-btn" onclick="toggleFav(this, 'هودي قطني رمادي VIP')">♥</button>
-      <div class="product-img-box" onclick="showDetails('هودي قطني رمادي VIP', 32000, 'قطن صافي 100% ناعم الملمس ومريح جداً للاستخدام اليومي.', 'https://images.unsplash.com/photo-1556821840-3a63f95609a7?q=80&w=260&auto=format&fit=crop')">
-        <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?q=80&w=260&auto=format&fit=crop" class="product-img" alt="هودي">
-      </div>
-      <div class="stars">★★★★★ (4.8)</div>
-      <div class="product-title" onclick="showDetails('هودي قطني رمادي VIP', 32000, 'قطن صافي 100% ناعم الملمس ومريح جداً للاستخدام اليومي.', 'https://images.unsplash.com/photo-1556821840-3a63f95609a7?q=80&w=260&auto=format&fit=crop')">هودي قطني رمادي VIP</div>
-      <div class="price-box">
-        <span class="old-price">40,000 د.ع</span>
-        <span class="product-price">32,000 د.ع</span>
-      </div>
-      <button class="add-btn" onclick="addToCart('هودي قطني رمادي VIP', 32000)">+</button>
-      <div class="clear"></div>
-    </div>
-
+    <div class="glass-box" style="font-size:14px; text-align:center;">جاري تحميل المنتجات من الجدول...</div>
   </div>
 
-  <!-- الشريط السفلي -->
   <div class="bottom-bar">
     <button class="fav-bar-btn" onclick="openFavModal()">♥ (<span id="favCount">0</span>)</button>
     <button class="order-btn" id="cartBtn" onclick="openCart()">السلة فارغة (0) - عرض السلة</button>
@@ -666,44 +349,84 @@
       <div style="font-size:16px; font-weight:bold; color:#0f172a; padding-top:2px;">سلة مشتريات VIP</div>
       <div class="clear"></div>
       <hr style="border:0; border-top:1px solid #cbd5e1; margin:8px 0;">
-      
       <div id="cartItemsList"></div>
-      
       <div id="cartTotalText" style="font-weight:bold; color:#0f172a; margin:10px 0; font-size:15px;"></div>
-      
       <input type="text" class="modal-input" id="custName" placeholder="اسم الزبون الكامل">
       <input type="text" class="modal-input" id="custAddress" placeholder="المحافظة / المنطقة / أقرب نقطة دالة">
       <input type="text" class="modal-input" id="custNote" placeholder="ملاحظات إضافية (القياس أو اللون المطلوب)">
-      
       <button class="order-btn" style="width:100%; margin-top:8px;" onclick="sendWhatsApp()">تأكيد وإرسال الطلب عبر واتساب</button>
     </div>
   </div>
 
 <script>
+  var sheetCsvUrl = "https://docs.google.com/spreadsheets/d/e/2PACX-1vT-X450HYCF5FuQ6yT8hDxzcBZZ0Q0F1HnliGDKArZFolgrHSlsE43HB5J7-dHDRUi0VJIaCoVGKY1a/pub?output=csv";
   var myPhone = "9647708000240";
   var cart = [];
   var favs = [];
+  var productsData = [];
 
-  function addToCart(name, price) {
+  function loadProductsFromSheet() {
+    fetch(sheetCsvUrl + "&t=" + new Date().getTime())
+      .then(function(res) { return res.text(); })
+      .then(function(text) {
+        var rows = text.split(/\r?\n/);
+        var html = "";
+        productsData = [];
+        for (var i = 1; i < rows.length; i++) {
+          if (!rows[i].trim()) continue;
+          var cols = rows[i].split(",");
+          if (cols.length < 7) continue;
+          var cat = cols[0].trim();
+          var badge = cols[1].trim();
+          var name = cols[2].trim();
+          var oldPrice = parseInt(cols[3].trim()) || 0;
+          var price = parseInt(cols[4].trim()) || 0;
+          var desc = cols[5].trim();
+          var img = cols[6].trim();
+          if (!name) continue;
+
+          var idx = productsData.length;
+          productsData.push({cat: cat, badge: badge, name: name, oldPrice: oldPrice, price: price, desc: desc, img: img});
+
+          html += '<div class="glass-box product-card" data-cat="' + cat + '" data-name="' + name + '">';
+          if (badge) html += '<div class="ribbon">' + badge + '</div>';
+          html += '<button class="fav-btn" onclick="toggleFav(this,' + idx + ')">♥</button>';
+          html += '<div class="product-img-box" onclick="showDetails(' + idx + ')">';
+          html += '<img src="' + img + '" class="product-img" alt="' + name + '"></div>';
+          html += '<div class="stars">★★★★★ (5.0)</div>';
+          html += '<div class="product-title" onclick="showDetails(' + idx + ')">' + name + '</div>';
+          html += '<div class="price-box">';
+          if (oldPrice > 0) html += '<span class="old-price">' + oldPrice.toLocaleString() + ' د.ع</span>';
+          html += '<span class="product-price">' + price.toLocaleString() + ' د.ع</span></div>';
+          html += '<button class="add-btn" onclick="addToCart(' + idx + ')">+</button>';
+          html += '<div class="clear"></div></div>';
+        }
+        document.getElementById("productsList").innerHTML = html || "<div class='glass-box' style='font-size:14px;'>لا توجد منتجات في الجدول حالياً</div>";
+      })
+      .catch(function() {
+        document.getElementById("productsList").innerHTML = "<div class='glass-box' style='font-size:14px;'>تعذر الاتصال بالجدول، تأكد من اتصال الإنترنت</div>";
+      });
+  }
+
+  function addToCart(idx) {
+    var p = productsData[idx];
     var found = false;
     for (var i = 0; i < cart.length; i++) {
-      if (cart[i].name === name) {
+      if (cart[i].name === p.name) {
         cart[i].qty += 1;
         found = true;
         break;
       }
     }
     if (!found) {
-      cart.push({name: name, price: price, qty: 1});
+      cart.push({name: p.name, price: p.price, qty: 1});
     }
     updateCartBar();
   }
 
   function changeQty(index, delta) {
     cart[index].qty += delta;
-    if (cart[index].qty <= 0) {
-      cart.splice(index, 1);
-    }
+    if (cart[index].qty <= 0) cart.splice(index, 1);
     updateCartBar();
     renderCartItems();
     if (cart.length === 0) closeCart();
@@ -717,27 +440,23 @@
   }
 
   function updateCartBar() {
-    var total = 0;
-    var count = 0;
+    var total = 0, count = 0;
     for (var i = 0; i < cart.length; i++) {
       total += cart[i].price * cart[i].qty;
       count += cart[i].qty;
     }
     var btn = document.getElementById("cartBtn");
-    if (count === 0) {
-      btn.innerText = "السلة فارغة (0) - عرض السلة";
-    } else {
-      btn.innerText = "عرض السلة (" + count + ") - " + total.toLocaleString() + " د.ع";
-    }
+    btn.innerText = count === 0 ? "السلة فارغة (0) - عرض السلة" : "عرض السلة (" + count + ") - " + total.toLocaleString() + " د.ع";
   }
 
-  function toggleFav(el, name) {
-    var idx = favs.indexOf(name);
-    if (idx === -1) {
+  function toggleFav(el, idx) {
+    var name = productsData[idx].name;
+    var fIdx = favs.indexOf(name);
+    if (fIdx === -1) {
       favs.push(name);
       el.classList.add("liked");
     } else {
-      favs.splice(idx, 1);
+      favs.splice(fIdx, 1);
       el.classList.remove("liked");
     }
     document.getElementById("favCount").innerText = favs.length;
@@ -757,43 +476,30 @@
     document.getElementById("favModal").style.display = "block";
   }
 
-  function closeFavModal() {
-    document.getElementById("favModal").style.display = "none";
-  }
+  function closeFavModal() { document.getElementById("favModal").style.display = "none"; }
 
-  function showDetails(name, price, desc, imgSrc) {
-    document.getElementById("detImg").src = imgSrc;
-    document.getElementById("detTitle").innerText = name;
-    document.getElementById("detDesc").innerText = desc;
-    document.getElementById("detPrice").innerText = "السعر: " + price.toLocaleString() + " د.ع";
-    document.getElementById("detAddBtn").onclick = function() {
-      addToCart(name, price);
-      closeDetails();
-    };
+  function showDetails(idx) {
+    var p = productsData[idx];
+    document.getElementById("detImg").src = p.img;
+    document.getElementById("detTitle").innerText = p.name;
+    document.getElementById("detDesc").innerText = p.desc;
+    document.getElementById("detPrice").innerText = "السعر: " + p.price.toLocaleString() + " د.ع";
+    document.getElementById("detAddBtn").onclick = function() { addToCart(idx); closeDetails(); };
     document.getElementById("detailsModal").style.display = "block";
   }
 
-  function closeDetails() {
-    document.getElementById("detailsModal").style.display = "none";
-  }
+  function closeDetails() { document.getElementById("detailsModal").style.display = "none"; }
 
   function openCart() {
-    if (cart.length === 0) {
-      alert("السلة فارغة، اختر منتجاً أولاً!");
-      return;
-    }
+    if (cart.length === 0) { alert("السلة فارغة، اختر منتجاً أولاً!"); return; }
     renderCartItems();
     document.getElementById("cartModal").style.display = "block";
   }
 
-  function closeCart() {
-    document.getElementById("cartModal").style.display = "none";
-  }
+  function closeCart() { document.getElementById("cartModal").style.display = "none"; }
 
   function renderCartItems() {
-    var list = document.getElementById("cartItemsList");
-    var html = "";
-    var total = 0;
+    var html = "", total = 0;
     for (var i = 0; i < cart.length; i++) {
       var subTotal = cart[i].price * cart[i].qty;
       total += subTotal;
@@ -806,7 +512,7 @@
       html += '<button class="qty-btn" onclick="changeQty(' + i + ', 1)">+</button>';
       html += '<div class="clear"></div></div>';
     }
-    list.innerHTML = html;
+    document.getElementById("cartItemsList").innerHTML = html;
     document.getElementById("cartTotalText").innerText = "المجموع الكلي: " + total.toLocaleString() + " د.ع";
   }
 
@@ -814,28 +520,20 @@
     var name = document.getElementById("custName").value.trim();
     var address = document.getElementById("custAddress").value.trim();
     var note = document.getElementById("custNote").value.trim();
-    
-    if (name === "" || address === "") {
-      alert("يرجى كتابة الاسم والعنوان لإتمام الطلب!");
-      return;
-    }
+    if (!name || !address) { alert("يرجى كتابة الاسم والعنوان لإتمام الطلب!"); return; }
 
     var total = 0;
     var msg = "مرحباً، طلب جديد من متجر بشير VIP:%0A%0A";
     msg += "👤 الاسم: " + name + "%0A";
     msg += "📍 العنوان: " + address + "%0A";
-    if (note !== "") {
-      msg += "📝 ملاحظات: " + note + "%0A";
-    }
+    if (note !== "") msg += "📝 ملاحظات: " + note + "%0A";
     msg += "%0A🛒 المنتجات المطلوبة:%0A";
-    
     for (var i = 0; i < cart.length; i++) {
       var subTotal = cart[i].price * cart[i].qty;
       total += subTotal;
       msg += (i + 1) + "- " + cart[i].name + " (العدد: " + cart[i].qty + ") = " + subTotal.toLocaleString() + " د.ع%0A";
     }
     msg += "%0A💰 المجموع الكلي: " + total.toLocaleString() + " د.ع";
-    
     window.open("https://wa.me/" + myPhone + "?text=" + msg, "_blank");
   }
 
@@ -843,14 +541,9 @@
     var items = document.getElementsByClassName("cat-item");
     for (var i = 0; i < items.length; i++) items[i].classList.remove("active");
     el.classList.add("active");
-
     var cards = document.getElementsByClassName("product-card");
     for (var j = 0; j < cards.length; j++) {
-      if (cat === "all" || cards[j].getAttribute("data-cat") === cat) {
-        cards[j].style.display = "inline-block";
-      } else {
-        cards[j].style.display = "none";
-      }
+      cards[j].style.display = (cat === "all" || cards[j].getAttribute("data-cat") === cat) ? "inline-block" : "none";
     }
   }
 
@@ -862,7 +555,8 @@
       cards[i].style.display = name.indexOf(q) > -1 ? "inline-block" : "none";
     }
   }
-</script>
 
+  loadProductsFromSheet();
+</script>
 </body>
 </html>
